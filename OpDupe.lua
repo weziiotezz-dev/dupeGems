@@ -1,5 +1,5 @@
 
--- FINEZEZ HUB | RollBrawl Visual Gem Spoof
+-- FINEZEZ HUB | RollBrawl Dupe Gems
 -- Made By Finezez
 
 local Players = game:GetService("Players")
